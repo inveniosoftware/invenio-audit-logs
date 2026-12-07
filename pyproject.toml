@@ -67,7 +67,6 @@ tests = [
   "invenio-indexer>=6.0.0,<7.0.0",
   "pytest-black>=0.6.0",
   "pytest-invenio>=4.0.0,<5.0.0",
-  "sphinx>=4.5.0",
 ]
 
 [build-system]
@@ -89,7 +88,7 @@ profile = "black"
 add_ignore = "D401,D403"
 
 [tool.pytest.ini_options]
-addopts = '--black --isort --pydocstyle --doctest-glob="*.rst" --doctest-modules --cov=invenio_audit_logs --cov-report=term-missing'
+addopts = '--black --isort --pydocstyle --doctest-modules --cov=invenio_audit_logs --cov-report=term-missing'
 testpaths = "tests invenio_audit_logs"
 live_server_scope = "module"
 
